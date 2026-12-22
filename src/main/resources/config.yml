@@ -1,0 +1,20 @@
+# Mining speed multiplier for all players.
+# 1.0 = normal speed
+# 0.5 = two times slower
+# 0.25 = four times slower
+# Allowed range: 0.01 - 100.0
+# You can change this value with /miningspeed set <multiplier> from the console or in game.
+break-speed-multiplier: 0.5
+
+# Multipliers for single block types.
+# The key is the block ID (for example stone, deepslate, dirt).
+# A block listed here uses its own multiplier instead of the default value above.
+# Allowed range: 0.01 - 100.0
+# You can change these values in game or from the console:
+#   /miningspeed set <block> <multiplier>
+#   /miningspeed remove <block>
+# Example:
+# block-multipliers:
+#   stone: 0.25
+#   deepslate: 0.15
+#   dirt: 0.75

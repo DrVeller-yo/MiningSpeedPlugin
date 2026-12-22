@@ -1,0 +1,19 @@
+name: MiningSpeed
+version: '${version}'
+main: dev.miningspeed.MiningSpeedPlugin
+description: Slows down block breaking speed for all players. Configurable in game and from console.
+author: Freebuff
+api-version: '26.4.1'
+
+commands:
+  miningspeed:
+    description: Manage the mining speed multiplier.
+    usage: /miningspeed <status|set <multiplier>|set <block> <multiplier>|remove <block>|reload>
+    aliases: [mspeed, digspeed]
+    permission: miningspeed.admin
+    permission-message: You do not have permission to use this command.
+
+permissions:
+  miningspeed.admin:
+    description: Allows use of /miningspeed.
+    default: op
